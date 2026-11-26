@@ -1,5 +1,9 @@
 # El comité de dictamen · Terapia Física
 
+> Forma parte del proyecto **Misiones UPSRJ**. Registro central (repositorios, servidores, conversaciones, decisiones y pendientes): https://github.com/chipoguerrero-lgtm/misiones/blob/main/PROYECTO.md
+>
+> Las misiones de este sitio ya tienen versión en la fábrica: `misiones/comite-tf/` y `misiones/comite-irc/`.
+
 Página de la misión exprés para LTF 06. Cristóbal Guerrero Hernández · UPSRJ · 2026.
 
 ## Contenido
